@@ -1,0 +1,8 @@
+Sitio estático de tu portafolio (solo lectura).
+
+Para publicarlo gratis:
+- Netlify: descomprime esta carpeta y arrástrala a https://app.netlify.com/drop
+- GitHub Pages: sube estos archivos a un repositorio y activa Pages en Settings > Pages.
+
+El modo sobrio se abre agregando #sobrio o ?sobrio al final de la dirección.
+Cada vez que cambies algo en el panel de edición, vuelve a exportar y a subir.
